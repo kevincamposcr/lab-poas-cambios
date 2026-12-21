@@ -182,6 +182,14 @@ p{margin:0}
 .paq [hidden]{display:none}
 @media(min-width:860px){.paq.destacado{display:grid;grid-template-columns:1.3fr .7fr;align-items:center;gap:40px}}
 
+.paq-tit{font-size:clamp(1.8rem,4vw,2.6rem);font-weight:800;margin-bottom:22px}
+.paq-tit.otro{margin-top:56px;margin-bottom:0}
+.paq .cont{flex:1;margin-bottom:18px}
+.paq .cont ul{margin:12px 0 0;flex:none}
+.paq .gratis{margin-top:14px;font-weight:700;color:#C0362C}
+.paq .cont .gratis+ul{margin-top:4px}
+@media(min-width:1080px){.paquetes.otros{grid-template-columns:repeat(3,1fr)}}
+
 /* ===== A domicilio ===== */
 .domi{display:grid;gap:34px;align-items:center}
 .domi .cuadro{background:var(--tinta);color:#C9D6F2;border-radius:28px;padding:34px 30px}
@@ -404,6 +412,7 @@ footer .marca b span{color:#8FB0F5}
 <!-- ===== Promoción y paquetes ===== -->
 <section class="sec" id="paquetes">
   <div class="wrap">
+    <h2 class="paq-tit">Paquetes con descuento todo el año</h2>
     <!-- Promoción del mes: cambiar texto y precio cada mes -->
     <div class="promo">
       <div>
@@ -439,12 +448,64 @@ footer .marca b span{color:#8FB0F5}
           <a data-wa="Hola, me interesa el Chequeo para deportista." href="#">Apartar mi cita <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 20.5l1.3-4.1A8.5 8.5 0 1 1 8 19.6z"/></svg></a>
         </div>
       </article>
+    </div>
+
+    <h2 class="paq-tit otro">Otros paquetes</h2>
+    <div class="paquetes otros">
       <article class="paq">
-        <div class="tapones"><i class="tapon" style="background:var(--lavanda)"></i><i class="tapon" style="background:var(--dorado)"></i></div>
+        <div class="tapones"><i class="tapon" style="background:var(--lavanda)"></i><i class="tapon" style="background:var(--dorado)"></i><i class="tapon" style="background:var(--ambar)"></i></div>
         <h3>Paquete general</h3>
-        <ul><li>Glucosa</li><li>Perfil de lípidos</li><li>Ácido úrico</li><li>Hemograma completo</li></ul>
+        <div class="cont"><ul><li>Glucosa</li><li>P. Lípidos</li><li>Ácido úrico</li><li>Hemograma</li><li>P. Renal (Nitrógeno Ureico/Creatinina)</li></ul><p class="gratis">Gratis:</p><ul><li>Orina general</li><li>Enzimas hepáticas (TGO/TGP/GGT)</li></ul></div>
         <p class="req">Requiere ayuno de 8 a 12 horas</p>
         <a data-wa="Hola, quisiera el precio del Paquete general." href="#">Consultar precio <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 20.5l1.3-4.1A8.5 8.5 0 1 1 8 19.6z"/></svg></a>
+      </article>
+      <article class="paq">
+        <div class="tapones"><i class="tapon" style="background:var(--rojo)"></i></div>
+        <h3>Enf. transmisión sexual PCR orina</h3>
+        <div class="cont"><ul><li>Candida albicans</li><li>Chlamydia trachomatis</li><li>Gardnerella vaginalis</li><li>Mycoplasma genitalium</li><li>Mycoplasma hominis</li><li>Neisseria gonorrhoeae</li><li>Treponema pallidum</li><li>Trichomonas vaginalis</li><li>Ureaplasma urealyticum</li><li>Ureaplasma parvum</li><li>Herpes Simplex I</li><li>Herpes Simplex II</li></ul></div>
+        <a data-wa="Hola, quisiera el precio del paquete Enf. transmisión sexual PCR orina." href="#">Consultar precio <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 20.5l1.3-4.1A8.5 8.5 0 1 1 8 19.6z"/></svg></a>
+      </article>
+      <article class="paq">
+        <div class="tapones"><i class="tapon" style="background:var(--rojo)"></i></div>
+        <h3>Enf. transmisión sexual PCR orina/sangre</h3>
+        <div class="cont"><ul><li>Candida albicans</li><li>Chlamydia trachomatis</li><li>Gardnerella vaginalis</li><li>Mycoplasma genitalium</li><li>Mycoplasma hominis</li><li>Neisseria gonorrhoeae</li><li>Treponema pallidum</li><li>Trichomonas vaginalis</li><li>Ureaplasma urealyticum</li><li>Ureaplasma parvum</li><li>Herpes Simplex I</li><li>Herpes Simplex II</li><li>Hepatitis B</li><li>Hepatitis C</li><li>HIV</li><li>Anti Treponema Pallidum</li><li>VDRL</li></ul></div>
+        <a data-wa="Hola, quisiera el precio del paquete Enf. transmisión sexual PCR orina/sangre." href="#">Consultar precio <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 20.5l1.3-4.1A8.5 8.5 0 1 1 8 19.6z"/></svg></a>
+      </article>
+      <article class="paq">
+        <div class="tapones"><i class="tapon" style="background:var(--lavanda)"></i><i class="tapon" style="background:var(--dorado)"></i><i class="tapon" style="background:var(--ambar)"></i><i class="tapon" style="background:var(--rosa)"></i></div>
+        <h3>Control masculino</h3>
+        <div class="cont"><ul><li>Glucosa</li><li>Perfil de lípidos</li><li>Ácido úrico</li><li>Hemograma completo</li><li>Examen general de orina</li></ul><p class="gratis">Gratis:</p><ul><li>Antígeno Prostático</li></ul></div>
+        <a data-wa="Hola, quisiera el precio del paquete Control masculino." href="#">Consultar precio <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 20.5l1.3-4.1A8.5 8.5 0 1 1 8 19.6z"/></svg></a>
+      </article>
+      <article class="paq">
+        <div class="tapones"><i class="tapon" style="background:var(--lavanda)"></i><i class="tapon" style="background:var(--dorado)"></i><i class="tapon" style="background:var(--ambar)"></i><i class="tapon" style="background:var(--verde)"></i></div>
+        <h3>Control femenino</h3>
+        <div class="cont"><ul><li>Glucosa</li><li>Perfil de lípidos</li><li>Ácido úrico</li><li>Hemograma completo</li><li>Examen general de orina</li></ul><p class="gratis">Gratis:</p><ul><li>TSH</li></ul></div>
+        <a data-wa="Hola, quisiera el precio del paquete Control femenino." href="#">Consultar precio <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 20.5l1.3-4.1A8.5 8.5 0 1 1 8 19.6z"/></svg></a>
+      </article>
+      <article class="paq">
+        <div class="tapones"><i class="tapon" style="background:var(--ambar)"></i></div>
+        <h3>Paquete heces diarreicas</h3>
+        <div class="cont"><ul><li>Parásitos</li><li>Cryptosporidium</li><li>Campylobacter</li><li>Adenovirus</li><li>Rotavirus</li></ul></div>
+        <a data-wa="Hola, quisiera el precio del Paquete heces diarreicas." href="#">Consultar precio <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 20.5l1.3-4.1A8.5 8.5 0 1 1 8 19.6z"/></svg></a>
+      </article>
+      <article class="paq">
+        <div class="tapones"><i class="tapon" style="background:var(--verde)"></i></div>
+        <h3>Paquete testosterona</h3>
+        <div class="cont"><ul><li>Testosterona total</li><li>Testosterona libre</li><li>Testosterona biodisponible</li><li>SHBG</li></ul></div>
+        <a data-wa="Hola, quisiera el precio del Paquete testosterona." href="#">Consultar precio <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 20.5l1.3-4.1A8.5 8.5 0 1 1 8 19.6z"/></svg></a>
+      </article>
+      <article class="paq">
+        <div class="tapones"><i class="tapon" style="background:var(--gris)"></i></div>
+        <h3>Celiaquía</h3>
+        <div class="cont"><ul><li>Transglutaminasa IgA</li><li>Transglutaminasa IgG</li><li>HLA DQ2-DQ8</li></ul></div>
+        <a data-wa="Hola, quisiera el precio del paquete Celiaquía." href="#">Consultar precio <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 20.5l1.3-4.1A8.5 8.5 0 1 1 8 19.6z"/></svg></a>
+      </article>
+      <article class="paq">
+        <div class="tapones"><i class="tapon" style="background:var(--gris)"></i></div>
+        <h3>Panel tropical PCR</h3>
+        <div class="cont"><ul><li>Dengue IgG/IgM/NS1</li><li>Chikungunya</li><li>Zika</li><li>Fiebre amarilla</li><li>Marayo</li><li>Virus del Nilo Occidental</li></ul></div>
+        <a data-wa="Hola, quisiera el precio del paquete Panel tropical PCR." href="#">Consultar precio <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 20.5l1.3-4.1A8.5 8.5 0 1 1 8 19.6z"/></svg></a>
       </article>
       <article class="paq">
         <div class="tapones"><i class="tapon" style="background:var(--lavanda)"></i><i class="tapon" style="background:var(--dorado)"></i></div>
@@ -682,6 +743,8 @@ elegir(1);
 if(Date.now()>=Date.parse('2027-02-01T00:00:00-06:00')){
   document.querySelectorAll('[data-enero]').forEach(function(e){e.hidden=true});
   document.querySelector('[data-regular]').hidden=false;
+  var dep=document.querySelector('.paq.destacado'); /* sin descuento: pasa a Otros paquetes */
+  dep.classList.remove('destacado');document.querySelector('.paquetes.otros').appendChild(dep);
 }
 
 /* ===== Detalles ===== */
