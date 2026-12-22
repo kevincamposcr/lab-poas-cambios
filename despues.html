@@ -438,7 +438,7 @@ footer .priv{grid-column:1/-1}
     </div>
 
     <div class="paquetes">
-      <article class="paq destacado">
+      <article class="paq destacado" id="deportista">
         <div>
           <div class="tapones"><i class="tapon" style="background:var(--lavanda)"></i><i class="tapon" style="background:var(--dorado)"></i></div>
           <h3>Chequeo para deportista</h3>
@@ -451,6 +451,19 @@ footer .priv{grid-column:1/-1}
           <p class="monto grande" data-regular hidden>₡108 000</p>
           <p class="req">Requiere ayuno de 8 a 12 horas</p>
           <a data-wa="Hola, me interesa el Chequeo para deportista." href="#">Apartar mi cita <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 20.5l1.3-4.1A8.5 8.5 0 1 1 8 19.6z"/></svg></a>
+        </div>
+      </article>
+      <article class="paq destacado">
+        <div>
+          <div class="tapones"><i class="tapon" style="background:var(--lavanda)"></i><i class="tapon" style="background:var(--dorado)"></i><i class="tapon" style="background:var(--ambar)"></i></div>
+          <h3>Examen general + renal + hepático</h3>
+          <div class="cont"><ul><li>Glucosa</li><li>Perfil de lípidos (colesterol total, LDL, HDL y triglicéridos)</li><li>Ácido úrico</li><li>Hemograma completo</li><li>Perfil renal (nitrógeno ureico y creatinina)</li></ul><p class="gratis">Gratis:</p><ul><li>Orina general</li><li>Enzimas hepáticas (TGO, TGP, GGT y fosfatasa alcalina)</li></ul></div>
+        </div>
+        <div>
+          <p class="monto grande">₡62 400</p>
+          <p class="regular">IVA incluido</p>
+          <p class="req">Requiere ayuno de 8 a 12 horas</p>
+          <a data-wa="Hola, me interesa el Examen general + renal + hepático (₡62 400)." href="#">Apartar mi cita <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 20.5l1.3-4.1A8.5 8.5 0 1 1 8 19.6z"/></svg></a>
         </div>
       </article>
     </div>
@@ -511,13 +524,6 @@ footer .priv{grid-column:1/-1}
         <h3>Panel tropical PCR</h3>
         <div class="cont"><ul><li>Dengue IgG/IgM/NS1</li><li>Chikungunya</li><li>Zika</li><li>Fiebre amarilla</li><li>Marayo</li><li>Virus del Nilo Occidental</li></ul></div>
         <a data-wa="Hola, quisiera el precio del paquete Panel tropical PCR." href="#">Consultar precio <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 20.5l1.3-4.1A8.5 8.5 0 1 1 8 19.6z"/></svg></a>
-      </article>
-      <article class="paq">
-        <div class="tapones"><i class="tapon" style="background:var(--lavanda)"></i><i class="tapon" style="background:var(--dorado)"></i></div>
-        <h3>General, renal y hepático</h3>
-        <ul><li>Todo el examen general</li><li>Nitrógeno ureico y creatinina</li><li>TGO, TGP, GGT y fosfatasa alcalina</li></ul>
-        <p class="req">Requiere ayuno de 8 a 12 horas</p>
-        <a data-wa="Hola, quisiera el precio del paquete General, renal y hepático." href="#">Consultar precio <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 20.5l1.3-4.1A8.5 8.5 0 1 1 8 19.6z"/></svg></a>
       </article>
       <article class="paq">
         <div class="tapones"><i class="tapon" style="background:var(--lavanda)"></i><i class="tapon" style="background:var(--dorado)"></i><i class="tapon" style="background:var(--ambar)"></i></div>
@@ -659,7 +665,7 @@ footer .priv{grid-column:1/-1}
       <summary>Aviso de privacidad</summary>
       <div>
         <p>En Laboratorio Clínico Poás respetamos su privacidad.</p>
-        <p><b>Visitas:</b> contamos de forma anónima las visitas a esta página para mejorar nuestro servicio.</p>
+        <p><b>Visitas:</b> registramos de forma anónima las visitas a esta página, las secciones que se ven y los botones que se tocan, para mejorar nuestro servicio.</p>
         <p><b>Servicios de Google:</b> el mapa y los tipos de letra son de Google, que puede recibir datos técnicos de su conexión y usar cookies según sus propias políticas.</p>
         <p><b>WhatsApp y llamadas:</b> la información que nos comparta se usa para atender su consulta y coordinar su cita.</p>
         <p><b>Sus derechos:</b> puede pedirnos ver, corregir o eliminar sus datos, conforme a la Ley 8968, por WhatsApp al 8762 3632 o al teléfono 2448 4973.</p>
@@ -759,7 +765,7 @@ elegir(1);
 if(Date.now()>=Date.parse('2027-02-01T00:00:00-06:00')){
   document.querySelectorAll('[data-enero]').forEach(function(e){e.hidden=true});
   document.querySelector('[data-regular]').hidden=false;
-  var dep=document.querySelector('.paq.destacado'); /* sin descuento: pasa a Otros paquetes */
+  var dep=document.getElementById('deportista'); /* sin descuento: pasa a Otros paquetes */
   dep.classList.remove('destacado');document.querySelector('.paquetes.otros').appendChild(dep);
 }
 
@@ -767,6 +773,51 @@ if(Date.now()>=Date.parse('2027-02-01T00:00:00-06:00')){
 document.getElementById('anio').textContent=new Date().getFullYear();
 var nav=document.getElementById('nav');
 addEventListener('scroll',function(){nav.classList.toggle('sc',scrollY>8)},{passive:true});
+</script>
+<script defer src="https://cloud.umami.is/script.js" data-website-id="247e2db7-753e-4d38-a416-082fdd5c8376" data-domains="labclinicopoas.com,www.labclinicopoas.com"></script>
+<!-- ===== Estadísticas de clics (Umami) =====
+     Solo registra en labclinicopoas.com. Los números se ven en cloud.umami.is -->
+<script>
+(function(){
+  var vistas={};
+  function anotar(n){ if(!window.umami) return false; window.umami.track(n.slice(0,50)); return true; }
+  function desde(a){
+    if(a.closest('.flota')) return 'botón flotante';
+    if(a.closest('.nav')) return 'menú de arriba';
+    if(a.closest('.ficha, #ficha')){ var t=document.querySelector('.tubo[aria-pressed="true"] span'); return 'examen '+(t?t.textContent:''); }
+    if(a.closest('.hero')) return 'inicio';
+    if(a.closest('#domicilio')) return 'a domicilio';
+    if(a.closest('#ubicacion')) return 'ubicación';
+    return 'final de la página';
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('a,button,summary'); if(!el) return;
+    var h=el.getAttribute('href')||'';
+    if(el.classList.contains('tubo')) anotar('Examen: '+el.textContent.trim());
+    else if(h.indexOf('https://wa.me/')===0){
+      var paq=el.closest('.paq');
+      if(paq) anotar('Paquete: '+paq.querySelector('h3').textContent.replace(/^Paquete /,''));
+      else if(/promoci/.test(el.getAttribute('data-wa')||'')) anotar('Paquete: Promoción del mes');
+      else anotar('WhatsApp: '+desde(el));
+    }
+    else if(h.indexOf('tel:')===0) anotar('Llamada');
+    else if(h.indexOf('google.com/maps')>-1) anotar(h.indexOf('/dir/')>-1?'Cómo llegar':'Ver en Google Maps');
+    else if(h.indexOf('facebook.com')>-1) anotar('Facebook');
+    else if(h.indexOf('instagram.com')>-1) anotar('Instagram');
+    else if(h.charAt(0)==='#'&&el.closest('.nav')) anotar('Menú: '+el.textContent.trim());
+  });
+  /* Hasta dónde llegan: se anota una vez por sección */
+  if('IntersectionObserver' in window){
+    var nombres={examenes:'Exámenes',paquetes:'Paquetes',domicilio:'A domicilio',ubicacion:'Ubicación'};
+    var ojo=new IntersectionObserver(function(lista){
+      lista.forEach(function(x){
+        var id=x.target.id;
+        if(x.isIntersecting&&!vistas[id]&&anotar('Vio: '+nombres[id])){vistas[id]=1;ojo.unobserve(x.target);}
+      });
+    },{rootMargin:'0px 0px -40% 0px'});
+    Object.keys(nombres).forEach(function(id){var s=document.getElementById(id); if(s) ojo.observe(s);});
+  }
+})();
 </script>
 </body>
 </html>
